@@ -1,0 +1,16 @@
+// LeetCode 1929 - Concatenation of Array
+// Link: https://leetcode.com/problems/concatenation-of-array/
+// Language: C
+
+#include <stdio.h>
+#include <stdlib.h>
+
+int* getConcatenation(int* nums, int numsSize, int* returnSize) {
+    int* ans = (int*)malloc(2 * numsSize * sizeof(int));
+    for (int i = 0; i < numsSize; i++) {
+        ans[i] = nums[i];
+        ans[i + numsSize] = nums[i];
+    }
+    *returnSize = 2 * numsSize;
+    return ans;
+}
